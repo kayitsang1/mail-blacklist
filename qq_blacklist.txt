@@ -4,3 +4,4 @@ no-reply@mail.instagram.com
 noreply@email.openai.com
 noreply@jetsomore.com
 recommendations@discover.pinterest.com
+twilio-notifications@twilio.com
